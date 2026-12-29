@@ -6,13 +6,13 @@ function Users() {
     const [users, setUsers] = useState([]);
 
     useEffect(() => {
-        axios.get("http://https://mern-crud-backend-ecru.vercel.app/")
+        axios.get("https://mern-crud-backend-ecru.vercel.app/")
             .then(result => setUsers(result.data))
             .catch(err => console.log(err));
     }, []);
 
     const handleDelete = (id) => {
-        axios.delete(`http://https://mern-crud-backend-ecru.vercel.app/deleteUser/${id}`)
+        axios.delete(`https://mern-crud-backend-ecru.vercel.app/deleteUser/${id}`)
             .then(() => {
                 setUsers(prev => prev.filter(user => user._id !== id));
             })
