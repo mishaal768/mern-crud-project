@@ -1,0 +1,91 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #0d6efd;
+    font-family: Arial, sans-serif;
+    min-height: 100vh;
+}
+
+.page-wrapper {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 30px 15px;
+}
+
+.list-card {
+    width: 610px;
+    max-width: 100%;
+    background-color: white;
+    padding: 15px;
+    border-radius: 6px;
+}
+
+.form-card {
+    width: 610px;
+    max-width: 100%;
+    background-color: white;
+    padding: 15px;
+    border-radius: 6px;
+}
+
+.form-card h2 {
+    font-size: 30px;
+    font-weight: 500;
+    margin-bottom: 8px;
+}
+
+.form-card label {
+    display: block;
+    margin-bottom: 3px;
+    color: #555;
+}
+
+.form-card .form-control {
+    margin-bottom: 10px;
+}
+
+.form-card .btn {
+    margin-top: 0;
+}
+
+.list-card .table {
+    margin-bottom: 15px;
+    vertical-align: middle;
+}
+
+.list-card .table th,
+.list-card .table td {
+    padding: 10px 8px;
+    white-space: nowrap;
+}
+
+.list-card .btn {
+    margin-right: 5px;
+}
+
+@media (max-width: 600px) {
+    .list-card {
+        overflow-x: auto;
+    }
+
+    .list-card .table {
+        min-width: 550px;
+    }
+}
+html,
+body,
+#root {
+    min-height: 100vh !important;
+    background-color: #0d6efd !important;
+}
+
+.page-wrapper {
+    min-height: 100vh;
+    background-color: #0d6efd !important;
+}
