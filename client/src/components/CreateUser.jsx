@@ -12,7 +12,8 @@ function CreateUser() {
     const Submit = (e) => {
         e.preventDefault();
 
-        axios.post("http://localhost:3001/createUser", {
+        axios.post("https://mern-crud-backend-ecru.vercel.app/createUser",
+         {
             name,
             email,
             age: Number(age)
